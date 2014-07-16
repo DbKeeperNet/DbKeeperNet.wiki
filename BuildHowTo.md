@@ -3,7 +3,7 @@ Describes how to build the DbKeeperNet.
 
 This page describes how to build DbKeeperNet projects since release 1.2.
 
-= Prerequisities =
+# Prerequisities
  * MSBuild v3.5
  * Microsoft.NET 2.0 SDK (with xsd.exe tool)
  * NUnit 2.5 (for unit test execution)
