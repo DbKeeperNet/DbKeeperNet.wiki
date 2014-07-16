@@ -1,4 +1,3 @@
-# Overview of built-in preconditions
 
 ```xml
 
