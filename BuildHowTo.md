@@ -1,4 +1,3 @@
-Describes how to build the DbKeeperNet.
 # Introduction
 
 This page describes how to build DbKeeperNet projects since release 1.2.
