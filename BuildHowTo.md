@@ -14,13 +14,13 @@ This page describes how to build DbKeeperNet projects since release 1.2.
 # Changing build properties
 Build process uses default properties specified in _Properties.xml_ file. All these properties may be overwritten by custom settings defined in _UserProperties.xml_ file.
 
-You can get one if you will copy _UserProperties.xml.sample_ which is stored in SVN to your _UserProperties.xml_ file with correct values.
+You can get one if you will copy _UserProperties.xml.sample_ which is stored in GIT to your _UserProperties.xml_ file with correct values.
 
-Properties which are not defined in UserProperties.xml will have default values defined in _Properties.xml_.
+Properties which are not defined in _UserProperties.xml_ will have default values defined in _Properties.xml_.
 
 # Apply changes in updates schema #
 
-To apply changes in the Update-1.0.xsd file and regenerate related classes perform following steps (changes are applied automatically if you build project using MSBuild):
+To apply changes in the _Update-1.0.xsd_ file and regenerate related classes perform following steps (changes are applied automatically if you build project using MSBuild):
 
  * setup path to the XSD.EXE utility using `<XsdTool />` property (see Changing build properties)
  * run _build.bat RebuildXsd_ batch file
