@@ -1,4 +1,4 @@
-{{{
+`
 <?xml version="1.0" encoding="utf-8"?>
 <xs:schema xmlns="http://code.google.com/p/dbkeepernet/Updates-1.0.xsd" xmlns:mstns="http://code.google.com/p/dbkeepernet/Updates-1.0.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="http://code.google.com/p/dbkeepernet/Updates-1.0.xsd" elementFormDefault="unqualified" version="1.0">
 	<xs:element name="Updates">
@@ -151,4 +151,4 @@ Each element is intended to be used as a database schema version.</xs:documentat
 		</xs:simpleContent>
 	</xs:complexType>
 </xs:schema>
-}}}
+`
