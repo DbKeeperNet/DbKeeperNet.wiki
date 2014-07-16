@@ -1,4 +1,4 @@
-Description of app.config configuration section
+An example of _App.config_/_Web.Config_ configuration section
 ```xml
 
 <?xml version="1.0" encoding="utf-8" ?>
