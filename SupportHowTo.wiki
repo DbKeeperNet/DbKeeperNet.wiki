@@ -1,0 +1,13 @@
+#summary How to get support
+
+= Bug report =
+
+You can report bugs on the *Issues* tab in the project menu, as the template please choose *Defect report from user*.
+
+= Feature request =
+
+Features may be also requested on the *Issues* tab in the project menu, for the template please choose *Feature request*.
+
+= Support request =
+
+Support requests please also add thru the *Issues* tab in the project menu, for the template please choose *Support request*.
