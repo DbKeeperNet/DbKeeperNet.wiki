@@ -4,7 +4,7 @@
 ## Release plans
 ### Planed release [1.6](http://code.google.com/p/dbkeepernet/issues/list?q=label:Release-1.6&can=1)
 
-[http://code.google.com/p/dbkeepernet/issues/list?can=2&q=Release-next Here] you can see what is currently done in SVN sources.
+[Here](http://code.google.com/p/dbkeepernet/issues/list?can=2&q=Release-next) you can see what is currently done in SVN sources.
 
 ### Release [1.5](http://code.google.com/p/dbkeepernet/issues/list?q=label:Release-1.5&can=1)
   * Add support for manual database connection initialization
