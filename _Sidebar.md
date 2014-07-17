@@ -3,7 +3,7 @@
   * [Configuration](Configuration)
   * [Sample update script](Sample update xml)
   * [Built-in preconditions overview](Overview of built in preconditions)
-  * [Current Script XML Schema](Editing xml schema how to)
+  * [Current Script XML Schema](Current schema)
   * [SupportHowTo How to get support]
   * [License](LICENSE)
   * [Build how-to](Build how to)
