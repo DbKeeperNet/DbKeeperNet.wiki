@@ -1,4 +1,4 @@
-* [Introduction](DbKeeperNet)
+* [*Introduction*](DbKeeperNet)
   * [Features](Features)
   * [Configuration](Configuration)
   * [Sample update script](Sample update xml)
@@ -7,4 +7,4 @@
   * [SupportHowTo How to get support]
   * [License](LICENSE)
   * [BuildHowTo Build how-to]
-* [Requirements Feature plan]
+* [*Feature plan*](Requirement)
