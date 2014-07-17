@@ -6,5 +6,5 @@
   * [CurrentSchema Current Script XML Schema]
   * [SupportHowTo How to get support]
   * [License](LICENSE)
-  * [BuildHowTo Build how-to]
+  * [Build how-to](Build how to)
 * [**Feature plan**](Requirements)
