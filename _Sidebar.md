@@ -2,7 +2,7 @@
   * [Features](Features)
   * [Configuration](Configuration)
   * [Sample update script](Sample update xml)
-  * [PreconditionsOverview Built-in preconditions overview]
+  * [Built-in preconditions overview](Overview of built in preconditions)
   * [CurrentSchema Current Script XML Schema]
   * [SupportHowTo How to get support]
   * [License](LICENSE)
