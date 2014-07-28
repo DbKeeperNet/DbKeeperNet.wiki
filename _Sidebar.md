@@ -8,3 +8,4 @@
   * [License](LICENSE)
   * [Build how-to](Build how to)
 * [**Feature plan**](Requirements)
+* [**Nuget packages**](Nuget packages)
