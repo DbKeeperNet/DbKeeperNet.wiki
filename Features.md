@@ -1,7 +1,7 @@
   * Very simply usable.
   * Highly configurable.
   * Each upgrade step is executed in separated transaction (if supported by database service). In the case of failure all future steps are prohibited.
-  * Planned support for different database engines:
+  * Support for different database engines:
     * MSSQL 2000, MSSQL 2005, MSSQL 2008 and SQL EXPRESS.
     * MySql Connector .NET support
     * PostgreSQL (Npgsql connector)
