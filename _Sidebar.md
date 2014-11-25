@@ -9,4 +9,6 @@
   * [Build how-to](Build how to)
 * [**Feature plan**](Requirements)
 * [**Nuget packages**](Nuget packages)
-* [**How to start**](http://www.codeproject.com/Articles/42091/DBKeeperNet-Keeps-Your-DB-Schema-Up-to-date)
+* **How-to**
+  * [Create first upgrade](https://github.com/DbKeeperNet/DbKeeperNet/blob/master/Demos/DbKeeperNet.SimpleDemo/README.md)
+  * [Create ASP.NET user/role](https://github.com/DbKeeperNet/DbKeeperNet/blob/master/Demos/DbKeeperNet.AspNetMembershipDemo/README.md)
