@@ -8,7 +8,7 @@ As a part of your database creation process you can also manage your ASP.NET rol
 See [Feature plans](Requirements) for more information.
 
 ## Basic features
-  * .NET 2.0 or newer 
+  * Fully compatible with MONO 4.5, .NET 2.0+
   * Highly [configurable](Configuration) functionality with support for user [extensions](Extensions)
   * In basic scenarious only a very little of code (for about 4 lines), behaviour of the engine can be configured in App.Config or Web.Config files
   * Update scripts are written in [XML](Sample update xml)
