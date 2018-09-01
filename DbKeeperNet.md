@@ -1,7 +1,7 @@
 ## Introduction
 Do you work on a database project and you need quickly and simply distribute your new or modified database schema? **DbKeeperNet** is a right way for you.
 
-**DbKeeperNet** is a project which goal is to provide a simple, easy to use and free ADO.NET platform for distribution of relational database schema updates/changes (database schema updater, RDBMS schema distribution tool). You can use it freely in both commercial and non-commercial applications as you need.
+**DbKeeperNet** is a project which goal is to provide a simple, easy to use and free ADO.NET platform for distribution of relational database schema updates/changes (database schema updater, RDBMS schema distribution tool, database migrations). You can use it freely in both commercial and non-commercial applications as you need.
 
 As a part of your database creation process you can also manage your ASP.NET roles and accounts via member ship providers.
 
