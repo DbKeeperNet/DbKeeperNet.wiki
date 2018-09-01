@@ -10,5 +10,5 @@
 * [**Feature plan**](Requirements)
 * [**Nuget packages**](Nuget packages)
 * **How-to**
-  * [Create first upgrade](https://github.com/DbKeeperNet/DbKeeperNet/blob/master/Demos/DbKeeperNet.SimpleDemo/README.md)
+  * [Create first upgrade](https://github.com/DbKeeperNet/DbKeeperNet/blob/master/demos/README.md)
   * [Create ASP.NET user/role](https://github.com/DbKeeperNet/DbKeeperNet/blob/master/Demos/DbKeeperNet.AspNetMembershipDemo/README.md)
